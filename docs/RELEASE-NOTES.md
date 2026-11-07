@@ -1,5 +1,16 @@
 # Release notes
 
+## v1.3.2 — 2026-11-08
+
+- GET GAME now adds titles through Steam package 0 instead of injecting store-package licenses.
+- Added `AdditionalPackageApps` for Steam library, download, update and launch integration.
+- Genuine family-shared ownership is preserved instead of being replaced by added-app ownership.
+- Existing ticket, depot-key, manifest, achievement and store-menu systems remain in place.
+
+Validated against Steam build **1792618285** with all 41 hooks placed. Package-0,
+ownership, manifest, native client, update/launch binding, subscription and
+achievement regressions passed.
+
 ## v1.3.1 — 2026-11-02
 
 - Fixed helper hangs and output capture issues.
