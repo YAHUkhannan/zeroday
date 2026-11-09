@@ -1,5 +1,20 @@
 # Release notes
 
+## v1.3.5 — 2026-11-09
+
+- Fixed `Content Encrypted` and `Missing decryption key` failures when installing
+  or updating games added through `AdditionalPackageApps`.
+- Steam's local retail package data now excludes internal debug and development
+  depots while preserving shared Steamworks dependencies.
+- Explicit `InjectedDepots` remain available, and games without reliable local
+  package data continue unchanged rather than risking an incomplete install.
+
+Validated against Steam build **1792618285** with all 41 hooks placed. Previously
+failing updates for Slay the Princess, PATAPON 1+2 REPLAY, and Trails in the Sky
+SC completed successfully, and Slay the Princess launched through Steam after
+updating. Package-0, GET GAME, ownership, manifest, native-client, subscription,
+achievement, helper, installer, and installer-UI regressions passed.
+
 ## v1.3.4 — 2026-11-09
 
 - Fresh configurations now use `DisableUpdates: no`, allowing Steam to update
