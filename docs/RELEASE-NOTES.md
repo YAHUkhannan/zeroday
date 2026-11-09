@@ -1,5 +1,19 @@
 # Release notes
 
+## v1.3.3 — 2026-11-09
+
+- GET GAME performs one name-only store lookup and no longer discovers unused package IDs.
+- REMOVE GAME no longer requires a network lookup.
+- Config reloads refresh package apps, depots and licenses only when those sections change.
+- Package-0 app merging is deterministic and uses linear duplicate detection.
+- Large app/depot lists are logged as summaries instead of one line per entry.
+- Corrected legacy `AdditionalPackages` change detection.
+
+Validated against Steam build **1792618285** with all 41 hooks placed. An
+unchanged live config reload caused no license rebuild or package rewrite. The
+package-0, GET GAME, ownership, manifest, native-client, update/launch,
+subscription, achievement and helper regression suites passed.
+
 ## v1.3.2 — 2026-11-08
 
 - GET GAME now adds titles through Steam package 0 instead of injecting store-package licenses.
