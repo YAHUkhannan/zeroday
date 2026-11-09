@@ -42,8 +42,8 @@ updating anyway leaves ZeroDay disabled.
 
 ## Latest release
 
-[**ZeroDay v1.3.3**](https://github.com/YAHUkhannan/zeroday/releases/latest)
-reduces GET GAME network work and avoids unnecessary package/license refreshes.
+[**ZeroDay v1.3.4**](https://github.com/YAHUkhannan/zeroday/releases/latest)
+allows normal Steam updates for added games by default.
 See the [release notes](docs/RELEASE-NOTES.md) for details and validation limits.
 Steam build **1792618285** remains the validated client. The in-client store
 and library menus remain included; the installer does not install Decky Loader.

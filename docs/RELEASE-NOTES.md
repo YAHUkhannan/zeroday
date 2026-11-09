@@ -1,5 +1,16 @@
 # Release notes
 
+## v1.3.4 — 2026-11-09
+
+- Fresh configurations now use `DisableUpdates: no`, allowing Steam to update
+  `AdditionalPackageApps` normally.
+- Clarified that `DisableUpdates: yes` intentionally blocks updates for added apps.
+- Added an installer regression check for the update-enabled default.
+
+Existing configurations remain user-controlled and are not overwritten by the
+installer. If an existing config contains `DisableUpdates: yes`, change it to
+`DisableUpdates: no` to enable updates.
+
 ## v1.3.3 — 2026-11-09
 
 - GET GAME performs one name-only store lookup and no longer discovers unused package IDs.

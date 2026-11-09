@@ -147,6 +147,7 @@ class Install(unittest.TestCase):
         self.config.unlink()
         self.run_install('--no-plugin')
         self.assertIn('EnableDownloads: yes', self.config.read_text())
+        self.assertIn('DisableUpdates: no', self.config.read_text())
         self.assert_clean()
 
     def test_existing_runtime_opt_in_is_kept_on_uninstall(self):
