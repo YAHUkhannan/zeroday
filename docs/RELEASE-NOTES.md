@@ -1,5 +1,28 @@
 # Release notes
 
+## v1.3.6 — 2026-11-10
+
+Recommended for everyone on v1.3.5.
+
+- Fixed v1.3.5 removing DLC and linked-content depots from added games. The
+  retail filter now judges only depots that Steam lists as the game's own, so
+  DLC depots, depots borrowed from another app, and `AdditionalDepots` entries
+  are left alone. Internal debug and development depots are still excluded.
+- Fixed DLC depot manifests failing with `Access Denied` for added games, which
+  left affected titles stuck on `Update Required`.
+- The depot filter now prepares once per depot list instead of once per depot,
+  re-reads a Steam cache file only when that file changed, and parses about
+  three times faster.
+- Repeated log lines on the depot-list path are written only when the result
+  changes.
+
+Validated against Steam build **1792618285** with all 41 hooks placed. Across a
+129-game library no installed depot is excluded, and the nine known debug depots
+remain filtered. A previously stuck DLC update check completed, and the GET GAME
+button was confirmed on a live store page. Package-0, GET GAME, ownership,
+manifest, retail-depot, native-client, subscription, helper, cloud, and
+installer regressions passed. The 32-bit achievement-upgrade suite was not run.
+
 ## v1.3.5 — 2026-11-09
 
 - Fixed `Content Encrypted` and `Missing decryption key` failures when installing
