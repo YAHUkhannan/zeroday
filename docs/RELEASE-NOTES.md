@@ -1,5 +1,25 @@
 # Release notes
 
+## v1.3.10 — 2026-12-07
+
+- GET GAME titles now download their DLC content. ZeroDay unlocked DLC only
+  inside a running game, so Steam never counted it as owned and installed only
+  the base game. The Long Dark had no WINTERMUTE story mode and no Tales from
+  the Far Territory. ZeroDay now marks each DLC that has downloadable files as
+  owned, so Steam fetches it with the game.
+- A DLC is added only when a decryption key exists for every depot it would
+  download. One missing key fails the whole game update in Steam, so those DLC
+  are left out and logged until a key appears.
+- The AppIds blacklist or whitelist still applies to each DLC.
+
+Expect one-time updates after installing: every GET GAME title with DLC
+content downloads it once.
+
+Validated live on build **1792618285**: all 41 hooks placed, 254 DLC added
+across 38 games, and The Long Dark and Dishonored installed with their DLC
+depots. Build **1794536281** passed the offline native-client checks. All
+regression suites passed, plus the glibc-baseline check.
+
 ## v1.3.9 — 2026-12-07
 
 Required on stock SteamOS. Earlier releases did not load there at all.
