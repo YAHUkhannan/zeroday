@@ -117,6 +117,17 @@ put "Latest release ZeroDay.so: ${latest_payload:-unknown}"
 if [ -z "$zhash" ]; then flag "ZeroDay is not installed (no ZeroDay.so)"
 elif [ -n "$latest_payload" ] && [ "$zhash" != "$latest_payload" ]; then flag "ZeroDay is not the latest version"
 fi
+run "ldd --version | head -n 1"
+if [ -n "$zhash" ]; then
+	local ldso=/lib64/ld-linux-x86-64.so.2
+	[ -x "$ldso" ] || ldso=/usr/lib/ld-linux-x86-64.so.2
+	put "\$ $ldso --list ZeroDay.so"
+	"$ldso" --list "$zd/ZeroDay.so" > "$work/ldlist.txt" 2>&1
+	cat "$work/ldlist.txt" >> "$report"
+	if grep -q -E "not found|cannot open|error" "$work/ldlist.txt"; then
+		flag "This system cannot load ZeroDay.so: $(grep -m1 -E 'not found|cannot open|error' "$work/ldlist.txt" | sed 's/^[[:space:]]*//')"
+	fi
+fi
 if [ -f "$zd/client-update-pending" ]; then flag "ZeroDay is switched off: a Steam update is pending (client-update-pending)"; fi
 run "ls -la '$zd/client-update-pending' 2>/dev/null"
 run "ls -la '$HOME/.config/ZeroDay' 2>/dev/null"

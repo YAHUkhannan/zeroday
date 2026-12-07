@@ -1,5 +1,23 @@
 # Release notes
 
+## v1.3.9 — 2026-12-07
+
+Required on stock SteamOS. Earlier releases did not load there at all.
+
+- Fixed ZeroDay never starting on stock SteamOS. The library required glibc
+  2.44 and a recent C++ runtime, newer than SteamOS ships. When the library
+  could not load, Steam started without it and gave no error. No log file was
+  written, so it looked as if only GET GAME was missing. ZeroDay now bundles its
+  C++ runtime and needs glibc 2.36 or newer.
+- Added `tools/diagnose.sh`, a one-command report for troubleshooting a user's
+  Deck. It is read-only and sends an encrypted report to the developer.
+
+Validated on build **1792618285**: the library loaded with all 41 hooks placed,
+and GET GAME attached to the store. Build **1794536281** passed the offline
+native-client checks. A stock SteamOS 3.9.5 report confirmed the load failure
+this release fixes. The new library has not yet run on SteamOS itself. All
+regression suites passed, plus a new check of the library's glibc requirement.
+
 ## v1.3.8 — 2026-12-07
 
 Required for GET GAME on a stock or factory-reset Steam Deck.
