@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "payload": {
-    "ZeroDay.so": "2e935a2575dfff3c4108e71f888e22fcc5712e45147ed9b8c33d182b33417d43",
+    "ZeroDay.so": "f2efb81246f23ae0a23a2caf96b742c85850ef5b10e54e7d0bfeaa94c3864ca5",
     "library-inject.so": "2005a9e8a4c18b3f5d3b397a2aaf4600831775701d91a9913cafcae11cb4cc56"
   },
   "clients": [

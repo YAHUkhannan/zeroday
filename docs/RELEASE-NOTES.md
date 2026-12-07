@@ -1,5 +1,22 @@
 # Release notes
 
+## v1.3.8 — 2026-12-07
+
+Required for GET GAME on a stock or factory-reset Steam Deck.
+
+- Fixed GET GAME and the library Remove/Remuvo entries never appearing unless
+  something else, such as Decky Loader, had already turned on Steam's store
+  debugger. Steam only opens it when `.cef-enable-remote-debugging` exists in
+  its folder. ZeroDay now creates that file when Steam starts, before Steam
+  launches its web helper. The earlier approach added a debugger flag when the
+  web helper was launched, but Steam starts it in a way ZeroDay cannot see.
+
+Validated on build **1792618285** by deleting the file and restarting Steam:
+ZeroDay recreated it before the web helper started, all 41 hooks were placed,
+and GET GAME appeared on a Gaming Mode store page. Build **1794536281** reads
+the same file and passed the offline native-client checks, but has not been
+run live. All regression suites passed.
+
 ## v1.3.7 — 2026-12-07
 
 Recommended for everyone. Required for Steam Decks on Valve's current client.

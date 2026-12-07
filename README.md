@@ -42,8 +42,8 @@ updating anyway leaves ZeroDay disabled.
 
 ## Latest release
 
-[**ZeroDay v1.3.7**](https://github.com/YAHUkhannan/zeroday/releases/latest)
-supports Valve's current Steam Deck client and fixes failed download-code lookups.
+[**ZeroDay v1.3.8**](https://github.com/YAHUkhannan/zeroday/releases/latest)
+fixes GET GAME missing on stock and factory-reset Steam Decks.
 See the [release notes](docs/RELEASE-NOTES.md) for details and validation limits.
 Steam builds **1792618285** and **1794536281** are supported. The in-client store
 and library menus remain included; the installer does not install Decky Loader.

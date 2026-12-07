@@ -38,7 +38,7 @@ Steam and leaves ZeroDay disabled, including an existing mod installation;
 it does not install the new mod. Install a compatible ZeroDay release to
 enable it again. `--yes` does not accept this separate choice.
 
-Version 1.3.7 supports Steam builds **1792618285** and **1794536281**, checking the SHA-256 hashes
+Version 1.3.8 supports Steam builds **1792618285** and **1794536281**, checking the SHA-256 hashes
 of both `steamrt64/steamclient.so` and `steamrt64/steamui.so`. A newer build is
 not assumed compatible. Compatible installations need no update-manifest request.
 
