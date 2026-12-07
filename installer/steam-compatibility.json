@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "payload": {
-    "ZeroDay.so": "5f392b6c90195b0ca30f52803b6af4db70fd5cde33ebf27621eeed0f836eee53",
+    "ZeroDay.so": "2e935a2575dfff3c4108e71f888e22fcc5712e45147ed9b8c33d182b33417d43",
     "library-inject.so": "2005a9e8a4c18b3f5d3b397a2aaf4600831775701d91a9913cafcae11cb4cc56"
   },
   "clients": [
@@ -9,6 +9,11 @@
       "build": "1792618285",
       "steamclient_sha256": "17652d599bb46b6f316d59c37215efeb74ef892c8c3e7589df7d766ea3a9efa2",
       "steamui_sha256": "d4376171a7ffe96bab76f6203b4c65a2f6bff277a9212922b3ca106bf79a3b43"
+    },
+    {
+      "build": "1794536281",
+      "steamclient_sha256": "dab8df0daa27ffa6594ef5d6bc8cf707f37990220628f1f249fb30f4d88ade91",
+      "steamui_sha256": "48e48023b7b5035b6a7cad5e12590ea73ca3305c6052a28db42309b8fc81fe40"
     }
   ]
 }

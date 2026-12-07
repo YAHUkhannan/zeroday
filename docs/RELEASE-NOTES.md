@@ -1,5 +1,31 @@
 # Release notes
 
+## v1.3.7 — 2026-12-07
+
+Recommended for everyone. Required for Steam Decks on Valve's current client.
+
+- Added support for Steam build **1794536281**, the current Steam Deck stable
+  client. The installer previously refused it as unsupported. That build moves
+  fields in Steam's internal network packet, so ZeroDay's replies no longer
+  depend on per-build offsets there. Decks already on build 1792618285 are not
+  updated.
+- Fixed download-code lookups failing with `curl 10`, which stopped games from
+  downloading with `Failed to get manifest request code`. After Steam opened an
+  outside program, such as the file manager, it could collect ZeroDay's helper
+  process before ZeroDay read its result. Helpers now run where Steam cannot
+  collect them.
+- GET GAME now appears on store pages in Gaming Mode, above Purchase Options.
+  The D-pad cannot select it; use the touchscreen or trackpad.
+
+Steam signatures, interface bindings, packet layout and 25 hook install/remove
+checks passed offline against both builds. Live use is validated on build
+**1792618285** only, with all 41 hooks placed and downloads resuming after the
+lookup fix. Build 1794536281 has not been run live. Upstream changes up to
+2026-12-02 were reviewed; their x86-64 signatures already match ZeroDay's. The
+upstream changes not taken were the start-up move into `CreateInterface`, the
+ticket cache format change, the removal of `library-inject`, and the new
+CD-key hook. The 32-bit achievement-upgrade suite was not run.
+
 ## v1.3.6 — 2026-11-10
 
 Recommended for everyone on v1.3.5.
