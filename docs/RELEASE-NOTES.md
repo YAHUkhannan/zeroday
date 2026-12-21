@@ -1,5 +1,18 @@
 # Release notes
 
+## v1.3.11 — 2026-12-21
+
+- Added support for Steam build **1797451042**, the current Steam Deck stable
+  client. Six signatures no longer matched it. The replacements resolve to the
+  same functions on all three supported builds.
+- Fixed the license flags on added games. ZeroDay marked them as a pending gift
+  instead of a permanent license.
+
+Validated live on build **1792618285**: all 41 hooks placed, and added games and
+DLC still present. Builds **1794536281** and **1797451042** passed the offline
+native-client checks but have not been run live with this release. All
+regression suites passed, plus the glibc-baseline check.
+
 ## v1.3.10 — 2026-12-07
 
 - GET GAME titles now download their DLC content. ZeroDay unlocked DLC only
