@@ -1,5 +1,20 @@
 # Release notes
 
+## v1.3.13 — 2026-12-29
+
+- GET GAME no longer waits for a desktop notification to finish. Without a
+  notification service, as in Gaming Mode, that wait could leave the button stuck.
+- When a missing key blocks an install or update, ZeroDay names the game once,
+  checks the key list every hour and retries when the key appears. Games that
+  were paused or uninstalled are left alone.
+- Ticket and key servers that keep timing out or report being down are skipped
+  for five minutes. A key server outage no longer marks keys as missing for the
+  rest of the session.
+
+The offline native-client checks pass on all four supported Steam builds. Run
+live in Desktop Mode on build **1792618285**; the Gaming Mode button fix has only
+been tested offline.
+
 ## v1.3.12 — 2026-12-29
 
 - Added support for Steam build **1797911173**, the current Steam Deck stable

@@ -42,8 +42,8 @@ updating anyway leaves ZeroDay disabled.
 
 ## Latest release
 
-[**ZeroDay v1.3.12**](https://github.com/YAHUkhannan/zeroday/releases/latest)
-adds support for the December 22 Steam client.
+[**ZeroDay v1.3.13**](https://github.com/YAHUkhannan/zeroday/releases/latest)
+fixes GET GAME getting stuck and retries downloads blocked by a missing key.
 See the [release notes](docs/RELEASE-NOTES.md) for details and validation limits.
 Steam builds **1792618285**, **1794536281**, **1797451042** and **1797911173**
 are supported. The in-client store
