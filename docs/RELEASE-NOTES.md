@@ -1,5 +1,14 @@
 # Release notes
 
+## v1.3.12 — 2026-12-29
+
+- Added support for Steam build **1797911173**, the current Steam Deck stable
+  client. The library is unchanged from v1.3.11, so existing installs that
+  already work do not need this update.
+
+Build **1797911173** passed the offline native-client checks, and every hooked
+function matches build **1797451042**. It has not been run live.
+
 ## v1.3.11 — 2026-12-21
 
 - Added support for Steam build **1797451042**, the current Steam Deck stable

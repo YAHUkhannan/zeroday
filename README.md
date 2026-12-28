@@ -42,10 +42,11 @@ updating anyway leaves ZeroDay disabled.
 
 ## Latest release
 
-[**ZeroDay v1.3.11**](https://github.com/YAHUkhannan/zeroday/releases/latest)
-adds support for the December 17 Steam client.
+[**ZeroDay v1.3.12**](https://github.com/YAHUkhannan/zeroday/releases/latest)
+adds support for the December 22 Steam client.
 See the [release notes](docs/RELEASE-NOTES.md) for details and validation limits.
-Steam builds **1792618285**, **1794536281** and **1797451042** are supported. The in-client store
+Steam builds **1792618285**, **1794536281**, **1797451042** and **1797911173**
+are supported. The in-client store
 and library menus remain included; the installer does not install Decky Loader.
 
 ## Documentation
